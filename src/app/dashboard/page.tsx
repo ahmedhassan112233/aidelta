@@ -145,6 +145,17 @@ export default function StudentDashboard() {
           </Link>
         </div>
 
+        
+        {/* AI Weak Topics Alert */}
+        <div className="p-5 bg-slate-900 border border-red-500/30 rounded-2xl space-y-2">
+          <div className="flex items-center gap-2 text-red-400 font-bold text-sm">
+            <span>🧠 تحليل الـ AI للتحصيل الدراسي:</span>
+          </div>
+          <p className="text-slate-300 text-xs">
+            أنت ضعيف في موضوع <strong className="text-red-400">Linked Lists (42%)</strong> بمادة Data Structures. ننصحك بفتح Lecture 3 وتوليد Quiz مخصص من 10 أسئلة.
+          </p>
+        </div>
+
         {/* Middle Section: Course Progress + Recommended & Live Activity */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Left Column (2 cols wide): Courses Progress */}
